@@ -15,3 +15,7 @@ __pycache__/
 !examples/*.json
 private/
 output/
+!downloads/v1.1.0/gijimi-exam-kit-chatgpt.zip
+!downloads/v1.1.0/gijimi-exam-kit-claude.zip
+!downloads/v1.1.0/gijimi-exam-kit-gemini.zip
+!downloads/v1.1.0/gijimi-exam-kit-codex.zip

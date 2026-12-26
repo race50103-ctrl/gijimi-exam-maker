@@ -1,0 +1,4 @@
+ecc2bf0c08552c8a1da1b8598bf85cd2c7e50faff091b935dcbf82d5cda369a3  gijimi-exam-kit-chatgpt.zip
+ecc2bf0c08552c8a1da1b8598bf85cd2c7e50faff091b935dcbf82d5cda369a3  gijimi-exam-kit-claude.zip
+df21947343422e9f98f62e29b734182f5216e4820141b875b21c3c181ce80d29  gijimi-exam-kit-gemini.zip
+7c35ea4df154871f479e957da0ba6ac1a79a092b11ca48c4a23332f36a930de2  gijimi-exam-kit-codex.zip

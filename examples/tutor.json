@@ -1,0 +1,12 @@
+{
+  "grade":8, "subject":"數學", "kind":"tutor", "topic":"保留零解與移項分解｜模擬輔導",
+  "instructions":"每題列式後寫出所有相異解。最後兩題獨立完成。",
+  "questions":[
+    {"section":"提出公因式","example":"$x²=5x$ 移項得 $x(x−5)=0$，所以解是 0 和 5。","text":"$x²=7x$","answer":"0、7","explanation":"$x(x−7)=0$，不要約掉 x。","link":"週考第 2 題，輔導組 2 人均未答對。","lines":2},
+    {"text":"$2x²+6x=0$","answer":"0、−3","explanation":"提出 $2x$，得 $2x(x+3)=0$。","link":"週考第 2 題","lines":2},
+    {"section":"移項分解","example":"$x²+x=6$ 先化為 $(x+3)(x−2)=0$，解為 −3 和 2。","text":"$x²+2x=8$","answer":"2、−4","explanation":"$(x+4)(x−2)=0$。","link":"週考第 4 題，輔導組 1 人空白，先確認卡在哪一步。","lines":2},
+    {"text":"$2x²+3x=2$","answer":"0.5、−2","explanation":"$(2x−1)(x+2)=0$。","link":"週考第 4 題","lines":2},
+    {"section":"獨立檢核","text":"$4x²=12x$","answer":"0、3","explanation":"$4x(x−3)=0$。","link":"檢核第 1、2 題的零解。","lines":2},
+    {"text":"$2x²+5x=3$","answer":"0.5、−3","explanation":"$(2x−1)(x+3)=0$。","link":"檢核第 3、4 題的移項。","lines":2}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "grade":8, "subject":"數學", "kind":"week", "topic":"因式分解｜四題示例", "minutes":12,
+  "instructions":"第 2～4 題請寫出計算過程與所有相異解，重根請註明。",
+  "questions":[
+    {"text":"哪一個數是 $(x+2)(x−6)=0$ 的解？","options":["2","−6","−2","0"],"answer":"C","explanation":"兩因式分別為零可得 $x=−2$ 或 $x=6$，選項只有 −2 符合。","points":20,"lines":2},
+    {"text":"$3x²=12x$","answer":"0、4","explanation":"提出公因式，得 $3x(x−4)=0$。直接除以 x 會漏掉 0。","points":25,"lines":4},
+    {"text":"$x²−12x+36=0$","answer":"6（重根）","explanation":"左式為 $(x−6)²$，兩根相同。","points":25,"lines":4},
+    {"text":"$2x²+7x=4$","answer":"0.5、−4","explanation":"移項後分解為 $(2x−1)(x+4)=0$，分別求解。","points":30,"lines":5}
+  ]
+}

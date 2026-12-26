@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gijimi Exam Maker 公開版"
+  short_description: "從國中英數自然教材照片製作週考，依匿名錯題補強並輸出分開的 Word"
+  default_prompt: "請用 $gijimi-exam-kit 依我上傳的教材與已教範圍出一份週考，學生卷和教師解答分開。"

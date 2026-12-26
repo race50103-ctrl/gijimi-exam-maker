@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+.DS_Store
+*.docx
+*.pdf
+*.csv
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.json
+!examples/*.json
+private/
+output/
